@@ -1,7 +1,6 @@
 USE MilitaryAirfield;
 GO
 
--- 1. Вылеты в заданную дату
 CREATE OR ALTER PROCEDURE GetFlightsByDate
     @FlightDate DATE
 AS
@@ -21,7 +20,6 @@ BEGIN
 END;
 GO
 
--- 2. Пилоты по заданному званию
 CREATE OR ALTER PROCEDURE GetPilotsByRank
     @Rank NVARCHAR(80)
 AS
@@ -35,8 +33,6 @@ BEGIN
 END;
 GO
 
--- 3. Самолеты, у которых суммарное время полетов
--- не меньше заданного значения
 CREATE OR ALTER PROCEDURE GetAircraftByFlightHours
     @MinimumHours DECIMAL(8,2)
 AS
@@ -53,8 +49,6 @@ BEGIN
 END;
 GO
 
--- 4. Пилоты, вылетавшие в заданную дату,
--- с адресами и телефонами
 CREATE OR ALTER PROCEDURE GetPilotsByFlightDate
     @FlightDate DATE
 AS
@@ -73,7 +67,6 @@ BEGIN
 END;
 GO
 
--- 5. Количество вылетов каждого пилота по месяцам
 CREATE OR ALTER PROCEDURE GetMonthlyPilotFlights
 AS
 BEGIN
@@ -94,8 +87,6 @@ BEGIN
 END;
 GO
 
--- Итоговый отчет: количество вылетов по каждому пилоту
--- за все даты и общий итог по всем пилотам
 CREATE OR ALTER PROCEDURE GetPilotFlightTotals
 AS
 BEGIN
