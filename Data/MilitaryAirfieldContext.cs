@@ -17,8 +17,7 @@ namespace MilitaryAirfieldApp.Data
         //если имя сервера .\SQLEXPRESS, строка подключения будет выглядеть так:
         //private static readonly string ConnectionString = @"Server=.\SQLEXPRESS;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
         //если используется LocalDB, то:
-        //private static readonly string ConnectionString = @"Server=(localdb)\MSSQLLocalDB;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
-        private static readonly string ConnectionString = @"Server=DESKTOP-IH8RIDT\SQLEXPRESS;Database=MilitaryAirfield;Integrated Security=True;TrustServerCertificate=True;";
+        private static readonly string ConnectionString = @"Server=(localdb)\MSSQLLocalDB;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
