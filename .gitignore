@@ -4,29 +4,3 @@
 *.suo
 *.userosscache
 *.sln.docstates
-
-# Build results
-[Bb]in/
-[Oo]bj/
-[Dd]ebug/
-[Rr]elease/
-x64/
-x86/
-
-# NuGet
-*.nupkg
-packages/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.bak
-
-# IDE
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
